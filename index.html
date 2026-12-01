@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Vachagan Muradyan | Software Engineer</title>
+    <title>Vachagan Muradyan | AI & Full-Stack Engineer</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -528,6 +528,25 @@
             footer small {
                 font-size: 0.75rem;
             }
+
+            .building-banner {
+                padding: 18px 16px;
+                text-align: center;
+            }
+
+            .building-banner-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .building-banner h5 {
+                font-size: 1rem;
+            }
+
+            .building-banner p {
+                font-size: 0.85rem;
+            }
         }
         
         /* Desktop adjustments */
@@ -592,6 +611,67 @@
             color: #58a6ff;
             font-size: 0.9rem;
         }
+
+        /* Currently Building Banner */
+        .building-banner {
+            background: linear-gradient(135deg, rgba(56, 139, 253, 0.12) 0%, rgba(46, 160, 67, 0.1) 100%);
+            border: 1px solid rgba(88, 166, 255, 0.35);
+            border-radius: 12px;
+            padding: 22px 28px;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+        }
+
+        .building-banner-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .building-status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(46, 160, 67, 0.15);
+            border: 1px solid rgba(63, 185, 80, 0.45);
+            color: #3fb950;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #3fb950;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 0 0 rgba(63, 185, 80, 0.7);
+            animation: pulseGreen 2s infinite;
+        }
+
+        @keyframes pulseGreen {
+            0% { box-shadow: 0 0 0 0 rgba(63, 185, 80, 0.7); }
+            70% { box-shadow: 0 0 0 8px rgba(63, 185, 80, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(63, 185, 80, 0); }
+        }
+
+        .building-banner h5 {
+            color: #ffffff;
+            margin-bottom: 6px;
+            font-size: 1.1rem;
+        }
+
+        .building-banner p {
+            color: #c9d1d9;
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
         
         /* Smooth scroll */
         html {
@@ -627,7 +707,7 @@
         <div class="row justify-content-center">
             <div class="col-lg-10 col-xl-8">
                 <h1 class="mb-2">Vachagan Muradyan</h1>
-                <h4 class="text-secondary mb-3">Software Engineer (Full-Stack & AI)</h4>
+                <h4 class="text-secondary mb-3">AI &amp; Full-Stack Engineer</h4>
                 
                 <div class="info-badges">
                     <div class="info-badge">
@@ -714,7 +794,28 @@
     </div>
 
     <div class="container py-5">
-        <h2 class="mb-5 pb-2 border-bottom border-secondary text-center">Projects</h2>
+        <h2 class="mb-4 pb-2 border-bottom border-secondary text-center">Projects</h2>
+
+        <div class="building-banner">
+            <div class="building-banner-content">
+                <div>
+                    <div class="building-status-pill">
+                        <span class="pulse-dot"></span>
+                        Actively Building
+                    </div>
+                    <h5><i class="bi bi-cpu me-2" style="color: #58a6ff;"></i>New AI &amp; Full-Stack Projects in Progress</h5>
+                    <p>
+                        While the showcase below highlights earlier milestones, I am currently working on new AI and full-stack engineering projects—combining LLM systems, scalable backends, and modern web architectures. New repositories and live demos are coming soon.
+                    </p>
+                </div>
+                <div class="flex-shrink-0">
+                    <a href="https://github.com/vachprogramming" target="_blank" class="btn btn-outline-custom">
+                        <i class="bi bi-github"></i> Follow on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+
         <div class="row g-5">
 
             <div class="col-12">
